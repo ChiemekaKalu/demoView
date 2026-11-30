@@ -4,7 +4,7 @@ Upload a Counter-Strike 2 demo file and get back a scoreboard and a scrubbable 2
 
 The demo parser is written from scratch in Go: no parsing library, just the binary format, a bit reader and Valve's protobuf definitions. Everything around it is a serverless pipeline on Cloudflare that parses in the cloud, recovers from its own failures and reparses every match when the parser improves.
 
-**[Try the sample replay](https://demoview-api-dev.chiemeka-kalu.workers.dev/m/sample)** (no upload needed)
+**[See the findings: what decides a CS2 round, from pro demos](https://demoview-api-dev.chiemeka-kalu.workers.dev/findings)** · [try a sample replay](https://demoview-api-dev.chiemeka-kalu.workers.dev/m/sample) (no upload needed)
 
 ![2D replay of a round on Mirage: player positions and view directions, grenades, a kill feed and a scrubber with kill marks](docs/replay.png)
 
