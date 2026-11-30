@@ -72,7 +72,7 @@ Each checkpoint maps to a v0 stage in the spec and ends with a check against rea
 - [x] CI workflows in `.github/`. They haven't run yet, because there's no remote.
   - **`ci.yml`:** 7 parallel jobs (parser, oracle, schema, worker, web, and a Docker build with no push) on PRs and non-main pushes.
   - **`deploy.yml`:** on main, pushes the image to Artifact Registry, then deploys dev, then prod. Each deploy runs Cloud Run, then D1 migrations, then the Worker, with `PARSER_URL` filled from the Cloud Run URL. It's being gated on CI, because the user commits straight to main.
-  - **Setup:** the first-run steps and GCP/Cloudflare prerequisites are in `.github/README.md`.
+  - **Setup:** the first-run steps and GCP/Cloudflare prerequisites are in `.github/CI.md`.
 - [x] Cloudflare dev and prod infra, done by the `cloud` session. Nothing is deployed yet.
   - D1 with the schema applied.
   - Queues and DLQs: `demoview-{env}-parse[-dlq]`.

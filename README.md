@@ -93,7 +93,7 @@ Parsing a binary format from scratch is easy to get almost right, so every chang
 | `web/` | The viewer |
 | `schema/` | The contract: JSON Schemas for `match.json`, round files and `pulse.json`, a validator, and samples to build against |
 | `tools/` | `oracle/` is the reference exporter. `align/` checks radar alignment, `adr/` holds research scripts, and `local/` stops local dev servers |
-| `.github/` | CI and deploys. Secrets and setup are in [`.github/README.md`](.github/README.md) |
+| `.github/` | CI and deploys. Secrets and setup are in [`.github/CI.md`](.github/CI.md) |
 
 ## Run it locally
 

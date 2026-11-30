@@ -1,7 +1,7 @@
 # Deploys on every push to main: the spec's "Merge to main" row. Nothing
 # deploys unless every CI check passes first (commits go straight to main,
 # with no pull request). Then dev is deployed and, only if that succeeds,
-# prod. See .github/README.md for the secrets and one-time setup.
+# prod. See .github/CI.md for the secrets and one-time setup.
 name: deploy
 
 on:
